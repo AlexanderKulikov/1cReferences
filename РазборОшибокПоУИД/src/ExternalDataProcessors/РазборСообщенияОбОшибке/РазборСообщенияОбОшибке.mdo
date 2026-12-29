@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e25b4f68-d438-47ff-91f6-d7487444727b">
+  <producedTypes>
+    <objectType typeId="80b7ef59-40e5-45d8-add7-d7721866572e" valueTypeId="a85ebd2f-2a23-4701-a2b5-6630bb1b19ca"/>
+  </producedTypes>
+  <name>РазборСообщенияОбОшибке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разбор сообщения «Объект не найден»</value>
+  </synonym>
+  <comment>Разбор &quot;Объект не найден&quot;: СсылкаДля1С — ссылочное поле (ЛюбаяСсылка) (сборка 11)</comment>
+  <containedObjects classId="c3831ec8-d8d5-4f93-8a22-f9bfae07327f" objectId="a1be6f3b-76c3-44a2-aafc-24424ad3f9ed"/>
+  <defaultForm>ExternalDataProcessor.РазборСообщенияОбОшибке.Form.Форма</defaultForm>
+  <forms uuid="bb7da46d-7e17-41ec-b87e-56fd35909c53">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разбор сообщения «Объект не найден»</value>
+    </synonym>
+  </forms>
+</mdclass:ExternalDataProcessor>

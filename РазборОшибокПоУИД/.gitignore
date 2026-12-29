@@ -1,0 +1,6 @@
+bin/
+.settings/
+.metadata/
+*.epf
+*.erf
+*.log
